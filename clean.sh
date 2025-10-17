@@ -15,6 +15,9 @@ npm cache clean --force
 echo "Cleaning bun cache..."
 rm -rf ~/.bun/install/cache
 
+echo "Cleaning yarn cache..."
+yarn cache clean
+
 echo "Cleaning Android cache..."
 rm -rf ~/.android/cache
 rm -rf ~/.android/build-cache
